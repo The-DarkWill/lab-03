@@ -1,0 +1,14 @@
+# C# / .NET
+bin/
+obj/
+*.user
+.vs/
+
+# C++
+*.obj
+*.exe
+out/
+
+# Общее
+.vscode/
+.idea/
